@@ -1,3 +1,9 @@
+![Quantum Engine · A Python toolkit for file encryption](./docs/assets/readme-masthead.svg)
+
+Documentation for installing the toolkit and using its file encryption and decryption features.
+
+---
+
 # Secure File Encryption Toolkit
 
 
